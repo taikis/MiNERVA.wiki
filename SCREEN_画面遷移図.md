@@ -2,7 +2,7 @@
 
 ## 図
 
-<div align="center"><img src="./img/screen-transition-diagram.png" alt="画面遷移図" width="300px"></div>
+<div align="center"><img src="https://github.com/taikis/MiNERVA/wiki/img/screen-transition-diagram.drawio.png" alt="画面遷移図" width="300px"></div>
 
 ## 画面概要
 
